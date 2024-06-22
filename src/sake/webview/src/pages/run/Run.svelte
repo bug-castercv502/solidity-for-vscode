@@ -85,7 +85,7 @@
     };
 </script>
 
-<main>
+<main class="w-full">
     <CallSetup bind:this={callSetup} />
 
     <Divider />
